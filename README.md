@@ -12,7 +12,7 @@ I build practical systems across **Computer Vision**, **Applied AI**, **Full-Sta
 
 ### Focus Areas
 
-- **Computer Vision & Applied AI:** Open-vocabulary detection, live tracking (optical flow, Kalman filtering, Hungarian association), DINOv2 embeddings, FAISS similarity search, and interactive OpenCV learning tools.
+- **Computer Vision & Applied AI:** Open-vocabulary detection, live tracking (optical flow, Kalman filtering, Hungarian association), and interactive OpenCV learning tools.
 - **Full-Stack AI Systems:** FastAPI microservices, WebSockets, React + TypeScript + Vite + Tailwind UIs, SQLite, Docker Compose, and automated pytest/Vitest/CI pipelines.
 - **Data & BI Analytics:** T-SQL data modeling, Python/NLP clustering (TF-IDF, SVD, K-Means), and interactive dashboards in Power BI (DAX), Tableau, and Excel.
 
@@ -24,7 +24,7 @@ I build practical systems across **Computer Vision**, **Applied AI**, **Full-Sta
 | :--- | :--- | :--- |
 | **[VisionLab (`vision_lab`)](https://github.com/aypx6/vision_lab)** | Interactive Computer Vision learning studio with browser labs, challenges, and a FastAPI + OpenCV parity backend. | `TypeScript` `React` `FastAPI` `OpenCV` `Docker` |
 | **[computer_vision_agent](https://github.com/aypx6/computer_vision_agent)** | Open-vocabulary CV agent (Florence-2, Grounding DINO, RT-DETR) with live camera tracking and a React Studio UI. | `Python` `PyTorch` `FastAPI` `WebSockets` `React` |
-| **[dupfinder](https://github.com/aypx6/dupfinder)** | Duplicate and near-duplicate image finder using Meta AI DINOv2 embeddings, FAISS `IndexFlatIP`, and FastAPI. | `Python` `DINOv2` `FAISS` `FastAPI` |
+| **[dupfinder](https://github.com/aypx6/dupfinder)** | Fast exact-duplicate image and video finder (`v3.0.0`) using byte size, `blake2b`, and streaming SHA-256 with FastAPI and a CLI. | `Python` `FastAPI` `SHA-256` `blake2b` `CLI` |
 | **[cv_evaluator](https://github.com/aypx6/cv_evaluator)** | Containerized HR decision-support platform using AHP/TOPSIS scoring, resume parsing (OCR), and SQLite audit logging. | `Python` `FastAPI` `PyTorch` `SQLite` `Docker` |
 | **[scopus_analysis](https://github.com/aypx6/scopus_analysis)** | NLP topic clustering (TF-IDF, SVD, K-Means) on Scopus bibliographic datasets paired with a Power BI dashboard. | `Python` `Scikit-learn` `NLP` `Power BI` |
 | **[aypx6.github.io](https://aypx6.github.io/)** | Personal portfolio showcasing AI/ML, Computer Vision, and Data & BI analytics projects. | `HTML` `CSS` `JavaScript` `GitHub Pages` |
@@ -45,7 +45,7 @@ I build practical systems across **Computer Vision**, **Applied AI**, **Full-Sta
 ### Tech Stack
 
 - **Languages:** Python, TypeScript, SQL (T-SQL), C, C++, HTML/CSS/JavaScript
-- **AI / ML & Vision:** PyTorch, Hugging Face, OpenCV, Scikit-learn, DINOv2, FAISS, NumPy, Pandas
+- **AI / ML & Vision:** PyTorch, Hugging Face, OpenCV, Scikit-learn, NumPy, Pandas
 - **Backend & Web:** FastAPI, React, Vite, Tailwind CSS, WebSockets, SQLite, MySQL, MS SQL Server
 - **Analytics & BI:** Power BI, DAX, Tableau, Excel, Matplotlib
 - **Tooling:** Docker, Git, GitHub Actions, pytest, Vitest
